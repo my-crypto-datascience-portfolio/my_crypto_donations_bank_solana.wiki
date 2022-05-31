@@ -1,5 +1,6 @@
 **Экран владельца (CREATOR)**
 
+- [Настройки банка донатов](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Settings_Update/)
 ***
 
 **Экран донатов (USERS)**
