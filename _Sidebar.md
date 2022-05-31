@@ -1,7 +1,16 @@
+**DEPLOY контракта (by CREATOR)**
+
+- [Создание банка донатов](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Deploy_Solana_Program/)
+
+***
+
 **Экран владельца (CREATOR)**
 
 - [Настройки банка донатов](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Settings_Update/)
+
 ***
 
 **Экран донатов (USERS)**
 - [Проводка доната](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Tx/)
+
+***
