@@ -44,3 +44,14 @@
 
     4. `[]` System program - program_id()
  
+**Результат**:
+
+Готовая резервация (структура, записанная в аккаунт) | **Данные о донате**
+
+pub struct Reservation {
+
+    pub donation_slot_account: Pubkey, | Метаданные доната
+
+    pub name: String,  | Кто сделал донат
+
+}
