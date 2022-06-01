@@ -5,12 +5,15 @@
 ***
 
 **Экран владельца (CREATOR)**
-
+- [**Разметка WEB страницы**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Web_Markup/)
 - [Настройки банка донатов](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Settings_Update/)
+- [Награждение ТОП-10](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Reward_Top10/)
+- [Остановка сбора SOL и вывод донатов](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Stop_and_Withdraw/)
 
 ***
 
 **Экран донатов (USERS)**
+- [**Разметка WEB страницы**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Web_Markup/)
 - [Проводка доната](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Tx/)
 
 ***
