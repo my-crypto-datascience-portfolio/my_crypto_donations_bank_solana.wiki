@@ -22,5 +22,6 @@
 
 **ТЕСТЫ**
 - [Ручные тесты](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Manual/)
-
+- [Функциональные тесты донатов](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Functional_Test/)
+- [Функциональные тесты CHRT](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Token_Functional_Test/)
 ***
