@@ -19,3 +19,8 @@
 - [Суммарные донаты](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Sum/)
 
 ***
+
+**ТЕСТЫ**
+- [Ручные тесты](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Manual/)
+
+***
