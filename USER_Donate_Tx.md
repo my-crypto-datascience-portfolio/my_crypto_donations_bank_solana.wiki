@@ -20,4 +20,12 @@
 
 ### Аккаунты
 
+Аккаунты на входе:
+
+    0. `[writeable,signer]` Funding account - просто USER (кто платит за аккаунт) = донатер
+
+    1. `[writeable]` Unallocated account - для хранения слота
+
+    2. `[]` System program - program_id()
+
 ## Подтверждение доната и финальная проводка
