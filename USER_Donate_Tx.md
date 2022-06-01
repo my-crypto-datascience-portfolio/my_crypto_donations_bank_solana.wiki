@@ -24,8 +24,23 @@
 
     0. `[writeable,signer]` Funding account - просто USER (кто платит за аккаунт) = донатер
 
-    1. `[writeable]` Unallocated account - для хранения слота
+    1. `[writeable]` Unallocated account - для хранения слота доната
 
     2. `[]` System program - program_id()
 
 ## Подтверждение доната и финальная проводка
+
+### Аккаунты
+
+Аккаунты на входе:
+
+    0. `[writeable]` bank account - аккаунт банка донатов (куда переводим донаты)
+
+    1. `[writeable,signer]` donation account: Funding account - просто USER (кто платит за аккаунт и за донат) = донатер
+
+    2. `[writeable]` reservation account: Unallocated account - новый аккаунт для резервации (аккаунт генерим внутри контракта)
+
+    3. `[writeable]` time slot account: Слот доната из предыдущего шага (уже сделали слот доната - теперь используем его)
+
+    4. `[]` System program - program_id()
+ 
