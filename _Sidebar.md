@@ -9,20 +9,20 @@
 - [Настройки банка донатов](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Settings_Update/)
 - [Награждение ТОП-10](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Reward_Top10/)
 - [Остановка сбора SOL и вывод донатов](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Stop_and_Withdraw/)
-
 ***
 
 **Экран донатов (USERS)**
+- [Описание задачи](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Task/)
 - [**Разметка WEB страницы**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Web_Markup/)
 - [**Команды для запуска**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Run/)
 - [Проводка доната](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Tx/)
-
+- [Fee redeem функционал](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Fee_Redeemer/)
 ***
 
 **Экран запроса статистики**
 - [Описание задачи](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Sum_Task/)
 - [**Разметка WEB страницы**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Sum_Web_Markup/)
-- [Суммарные донаты](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Sum/)
+- [Суммарные донаты / отчеты](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Sum/)
 
 ***
 
