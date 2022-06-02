@@ -5,13 +5,13 @@
 
 ## **`ОПИСАНИЯ ФУНКЦИОНАЛА:`**
 ***
-**DEPLOY контракта (by CREATOR)**
+### **`DEPLOY контракта (by CREATOR)`**
 
 - [Создание банка донатов](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Deploy_Solana_Program/)
 
 ***
 
-**Экран владельца (CREATOR)**
+### **`Экран владельца (CREATOR)`**
 - [Описание задачи (для CREATOR)](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Task/)
 - [**Разметка WEB страницы**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Web_Markup/)
 - [**Команды для запуска**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Run/)
@@ -20,7 +20,7 @@
 - [Остановка сбора SOL и вывод донатов](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Stop_and_Withdraw/)
 ***
 
-**Экран донатов (USERS)**
+### **`Экран донатов (USERS)`**
 - [Описание задачи (для USERS)](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Task/)
 - [**Разметка WEB страницы**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Web_Markup/)
 - [**Команды для запуска**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Run/)
@@ -28,14 +28,14 @@
 - [Fee redeem функционал](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Fee_Redeemer/)
 ***
 
-**Экран запроса статистики**
+### **`Экран запроса статистики`**
 - [Описание задачи](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Sum_Task/)
 - [**Разметка WEB страницы**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Sum_Web_Markup/)
 - [Суммарные донаты / отчеты](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Sum/)
 
 ***
 
-**ТЕСТЫ**
+### **`ТЕСТЫ`**
 - [Ручные тесты](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Manual_Test/)
 - [Функциональные тесты донатов](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Functional_Test/)
 - [Функциональные тесты CHRT](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Token_Functional_Test/)
