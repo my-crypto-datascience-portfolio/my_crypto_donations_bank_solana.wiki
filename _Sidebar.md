@@ -20,6 +20,8 @@
 ***
 
 **Экран запроса статистики**
+- [Описание задачи](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Sum_Task/)
+- [**Разметка WEB страницы**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Sum_Web_Markup/)
 - [Суммарные донаты](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Sum/)
 
 ***
