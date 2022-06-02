@@ -18,6 +18,7 @@
 - [Настройки банка донатов](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Settings_Update/)
 - [Награждение ТОП-10](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Reward_Top10/)
 - [Остановка сбора SOL и вывод донатов](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Stop_and_Withdraw/)
+
 ***
 
 ### **`Экран донатов (USERS)`**
@@ -26,6 +27,7 @@
 - [**Команды для запуска**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Run/)
 - [Проводка доната](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Tx/)
 - [Fee redeem функционал](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Fee_Redeemer/)
+
 ***
 
 ### **`Экран запроса статистики`**
@@ -40,4 +42,5 @@
 - [Функциональные тесты донатов](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Functional_Test/)
 - [Функциональные тесты CHRT](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Token_Functional_Test/)
 - [UNIT тесты](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/UNIT_Tests/)
+
 ***
