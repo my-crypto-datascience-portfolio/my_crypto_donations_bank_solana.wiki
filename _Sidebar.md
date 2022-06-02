@@ -5,6 +5,7 @@
 ***
 
 **Экран владельца (CREATOR)**
+- [Описание задачи](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Task/)
 - [**Разметка WEB страницы**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Web_Markup/)
 - [Настройки банка донатов](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Settings_Update/)
 - [Награждение ТОП-10](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Reward_Top10/)
