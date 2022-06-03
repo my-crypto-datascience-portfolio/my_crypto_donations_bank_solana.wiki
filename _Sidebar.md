@@ -7,6 +7,7 @@
 ***
 ### **`DEPLOY контракта (by CREATOR)`**
 - [Описание задачи (для DEPLOY)](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/DEPLOY_Task/)
+- [**Разметка WEB страницы (UI)**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/DEPLOY_Web_Markup/)
 - [Создание банка донатов](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Deploy_Solana_Program/)
 
 ***
