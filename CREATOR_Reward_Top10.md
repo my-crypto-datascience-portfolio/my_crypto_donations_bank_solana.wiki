@@ -6,4 +6,10 @@
 
 ### Механизм нахождения ТОП-10 донатеров
 
+**getProgramAccounts** - is a versatile RPC method that returns all accounts owned by a program
+
+  const programAccounts = await connection.**getProgramAccounts**(programId, {
+    **filters**: [],
+  });
+
 ---
