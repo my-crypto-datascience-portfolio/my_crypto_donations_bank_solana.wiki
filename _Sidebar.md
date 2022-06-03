@@ -6,7 +6,7 @@
 ## **`ОПИСАНИЯ ФУНКЦИОНАЛА:`**
 ***
 ### **`DEPLOY контракта (by CREATOR)`**
-
+- [Описание задачи (для DEPLOY)](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/DEPLOY_Task/)
 - [Создание банка донатов](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Deploy_Solana_Program/)
 
 ***
@@ -26,6 +26,7 @@
 - [**Разметка WEB страницы (UI)**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Web_Markup/)
 - [**Команды для запуска**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Run/)
 - [Проводка доната](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Tx/)
+- [Токены CHRT](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_CHRT_Tokens/)
 - [Fee redeem функционал](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Fee_Redeemer/)
 
 ***
