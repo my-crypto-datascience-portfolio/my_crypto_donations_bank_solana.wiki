@@ -26,8 +26,9 @@
 - [Описание задачи (для USERS)](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Task/)
 - [**Разметка WEB страницы (UI)**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Web_Markup/)
 - [**Команды для запуска**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Run/)
-- [Проводка доната](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Tx/)
+- [Проводка доната в SOL](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Tx/)
 - [Токены CHRT](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_CHRT_Tokens/)
+- [Проводка доната в CHRT](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Tx_CHRT_Token/)
 - [Fee redeem функционал](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Fee_Redeemer/)
 
 ***
