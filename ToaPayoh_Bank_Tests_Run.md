@@ -1,4 +1,5 @@
-1. **npm** install
-2. **npm** start
+1. **cd** /donations_bank/single_campaign_version/client/browser
+2. **npm** install
+3. **npm** start
 
 ---
