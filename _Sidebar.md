@@ -42,6 +42,7 @@
 
 ### **`ТЕСТЫ`**
 - [Ручные тесты](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Manual_Test/)
+- [**Команды для запуска**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/ToaPayoh_Bank_Tests_Run/)
 - [Функциональные тесты донатов](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Functional_Test/)
 - [Функциональные тесты CHRT](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Token_Functional_Test/)
 - [UNIT тесты](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/UNIT_Tests/)
