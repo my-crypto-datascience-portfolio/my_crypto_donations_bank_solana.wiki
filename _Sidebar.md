@@ -29,7 +29,7 @@
 - [**Команды для запуска**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Run/)
 - [Проводка доната в SOL](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Tx/)
 - [Токены CHRT](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_CHRT_Tokens/)
-- [Проводка доната в CHRT](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Tx_CHRT_Token/)
+- [Проводка доната в токенах CHRT](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Tx_CHRT_Token/)
 - [Fee redeem функционал](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Fee_Redeemer/)
 
 ***
