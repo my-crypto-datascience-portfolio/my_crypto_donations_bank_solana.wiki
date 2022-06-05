@@ -38,7 +38,7 @@
 - [Описание задачи](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Sum_Task/)
 - [**Разметка WEB страницы (UI)**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Sum_Web_Markup/)
 - [Суммарные донаты / отчеты](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Sum/)
-
+- [Проводка доната в сумматор статистики](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Stat_Counter/)
 ***
 
 ### **`ТЕСТЫ`**
