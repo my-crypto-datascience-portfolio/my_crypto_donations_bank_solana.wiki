@@ -37,6 +37,10 @@
 ---
 ## Аккаунты (для первой транзакции установки настроек)
 
+    0. `[signer, writable]` Owner of ToaPayoh Bank | Владелец платформы банка донатов
+    1. `[writable]` settings_account, PDA
+    2. `[]` Rent sysvar
+    3. `[]` System program
 ---
 ## Использование настроек банка донатов
 
