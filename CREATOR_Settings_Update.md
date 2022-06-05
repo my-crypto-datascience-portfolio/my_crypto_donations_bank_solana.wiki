@@ -37,10 +37,10 @@
 ---
 ## Аккаунты (для транзакции установки настроек)
 
-    0. `[signer, writable]` Owner of ToaPayoh Bank | Владелец платформы банка донатов
+    0. `[signer, writable]` Owner of ToaPayoh Bank | Владелец платформы банка донатов - кто платит за создание аккаунта
     1. `[writable]` settings_account, PDA
-    2. `[]` Rent sysvar
-    3. `[]` System program
+    2. `[]` Rent sysvar | Программа для оценки количества lamport, чтобы содержать аккаунт
+    3. `[]` System program | Системная программа для создания аккаунтов и перевода lamport
 ---
 ## Использование настроек банка донатов
 
