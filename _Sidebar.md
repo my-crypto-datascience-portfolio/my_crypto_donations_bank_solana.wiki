@@ -23,6 +23,10 @@
 
 ***
 
+### **`Экран инициатора (SUPER-USER)`**
+
+***
+
 ### **`Экран донатов (USERS)`**
 - [Описание задачи (для USERS)](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Task/)
 - [**Разметка WEB страницы (UI)**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/USER_Donate_Web_Markup/)
