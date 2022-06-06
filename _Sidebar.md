@@ -10,7 +10,6 @@
 - [**Разметка WEB страницы (UI)**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/DEPLOY_Web_Markup/)
 - [**Команды для запуска**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Deploy_Run/)
 - [Создание банка донатов](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Deploy_Solana_Program/)
-- [Мульти-кампании](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/ToaPayoh_Bank_Multi_Campaigns/)
 ***
 
 ### **`Экран владельца (CREATOR)`**
@@ -24,7 +23,7 @@
 ***
 
 ### **`Экран инициатора (SUPER-USER)`**
-
+- [Мульти-кампании](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/ToaPayoh_Bank_Multi_Campaigns/)
 ***
 
 ### **`Экран донатов (USERS)`**
