@@ -24,6 +24,7 @@
 
 ### **`Экран инициатора (SUPER-USER)`**
 - [Мульти-кампании](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/ToaPayoh_Bank_Multi_Campaigns/)
+- [Создание новой кампании](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/ToaPayoh_Bank_New_Campaign/)
 ***
 
 ### **`Экран донатов (USERS)`**
