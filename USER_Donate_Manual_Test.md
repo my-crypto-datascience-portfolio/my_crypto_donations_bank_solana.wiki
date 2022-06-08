@@ -10,6 +10,12 @@
 
 Команда airdrop:
 
+**solana airdrop** 1 "G8YKZphpAuBn8FixeFyZpq4RfAa2CoBkh3kcjcNTV2ax" -u localhost
+
 ---
 
 Команда проверки баланса аккаунтов:
+
+**solana balance** "G8YKZphpAuBn8FixeFyZpq4RfAa2CoBkh3kcjcNTV2ax" -u localhost
+
+---
