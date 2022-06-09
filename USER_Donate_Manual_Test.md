@@ -19,3 +19,14 @@
 **solana balance** "G8YKZphpAuBn8FixeFyZpq4RfAa2CoBkh3kcjcNTV2ax" -u localhost
 
 ---
+
+## TEST FLOW 1
+0. **DEPLOY / INIT**
+
+1. Airdrop на группу пользователей
+
+2. Проводка настроек в запущенный блокчейн | **page**: []
+
+3. Проводки донатов SOL от разных пользователей | **page**: []
+
+4. Запрос статистики | **page**: []
