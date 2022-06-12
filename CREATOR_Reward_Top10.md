@@ -20,3 +20,9 @@
 
 Будем делать это из WEB-UI.
 
+### Группировка по ключу (аккаунтам USER'ов) и суммирование
+Описано тут (используем их код):
+
+**[Having fun grouping arrays into maps with TypeScript](https://keestalkstech.com/2021/10/having-fun-grouping-arrays-into-maps-with-typescript/)**
+
+Т.е. из сохраненных слотов донатов (**мета-данных платежей**) можно построить всю статистику банка.
