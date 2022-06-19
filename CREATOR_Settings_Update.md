@@ -58,9 +58,24 @@
 
 **COST** = 0,00156708 (расход SOL на газ) * 70$ ~ **0.1 $**
 
+---
+### Варианты чтения настроек из WEB клиента
 
+`1. Выборка по ключу Pubkey программы банка + фильтр нужной структуры из всей выборки`
 
+connection.**getProgramAccounts**(this.programId, {..});
 
+С последующим **deserializeBankSettings**(accountId: PublicKey, data: Buffer): **DonationBankSettings**
+
+**Этот вариант может быть не оптимален для большого числа донатов в системе**.
+
+`2. Выборка по ключу Pubkey самих настроек`
+
+const account = await this.connection.**getAccountInfo**(this.**settingsPubkey**)
+
+Мы можем точно знать настройки всего банка (создаются один раз), но **можем не знать адрес настроек отдельных кампаний (динамически создаются)**.
+
+---
 
 
 
