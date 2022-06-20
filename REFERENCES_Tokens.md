@@ -1,0 +1,1 @@
+[Solana programs Part 1: **understanding SPL Token Mint**](https://medium.com/coinmonks/solana-programs-part-1-understanding-spl-token-mint-fabd13323219)
