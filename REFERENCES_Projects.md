@@ -5,3 +5,7 @@
 [Create a simple blog dApp on Solana](https://learn.figment.io/tutorials/create-a-simple-blog-dapp-on-solana)
 
 [**A Starter Kit for New Solana Developer**](https://hackmd.io/@ironaddicteddog/solana-starter-kit)
+
+## Youtube
+
+[**Create a Solana NFT collection** - Ultimate guide (devnet)](https://www.youtube.com/watch?v=35RO0lAEIxE&t=2876s)
