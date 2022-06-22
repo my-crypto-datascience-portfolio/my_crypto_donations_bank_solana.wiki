@@ -9,3 +9,5 @@
 ## Youtube
 
 [**Create a Solana NFT collection** - Ultimate guide (devnet)](https://www.youtube.com/watch?v=35RO0lAEIxE&t=2876s)
+
+[**Create a Solana NFT collection** ultimate guide V2 Update](https://www.youtube.com/watch?v=S7ZgRxeqRDY)
