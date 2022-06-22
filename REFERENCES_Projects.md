@@ -14,3 +14,5 @@
 [**Create a Solana NFT collection** ultimate guide V2 Update](https://www.youtube.com/watch?v=S7ZgRxeqRDY)
 
 [Whitelist and Public Mint - **Create Solana NFT Collection using Metaplex Candy Machine V2**](https://www.youtube.com/watch?v=asnupAj-IJg)
+
+[How to Airdrop on Solana using Gumdrop - Nov 27th '21](https://www.youtube.com/watch?v=xCaBqvQZDLQ)
