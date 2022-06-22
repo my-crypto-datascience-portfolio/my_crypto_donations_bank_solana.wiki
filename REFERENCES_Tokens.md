@@ -9,3 +9,5 @@
 ## Youtube
 
 [Presale & Whitelist in Candy Machine V2 with **SPL-TOKEN AIRDROP** (SOLANA NFT GUIDE)](https://www.youtube.com/watch?v=HPopPi-GTEI)
+
+[Solana NFT mint reveal - Launch Solana NFT collection with **Metaplex Candy Machine V2**](https://www.youtube.com/watch?v=K2ykv9IffdA)
