@@ -6,10 +6,20 @@
 
 **solana-keygen grind** --starts-with STM:1
 
-Получили файл: STM.. .json (keypair для токена)
+Получили файл: STM.. .json (keypair **для токена**)
 
 `1.2 Генерация keypair для аккаунта банка (основное хранилище токена)`
 
 **solana-keygen grind** --starts-with SUM:1
 
-Получили файл: SUM.. .json (keypair для банка)
+Получили файл: SUM.. .json (keypair **для банка**)
+
+`1.3 Создание нового токена`
+
+**spl-token create-token** STM.json --**mint-authority** ../token_owner/SUN.json --**fee-payer** ../token_owner/SUN.json -u testnet
+
+- Банк оплачивает создание токена и владеет правом MINT
+
+`1.4 Создание токен-аккаунта для банка`
+
+`1.5 MINT токена на токен-аккаунт банка`
