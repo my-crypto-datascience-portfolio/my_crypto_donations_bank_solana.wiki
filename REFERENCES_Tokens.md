@@ -5,3 +5,7 @@
 [Solana’s Token Program, Explained](https://pencilflip.medium.com/solanas-token-program-explained-de0ddce29714)
 
 [**How NFTs are represented in Solana**](https://lorisleiva.com/owning-digital-assets-in-solana/how-nfts-are-represented-in-solana)
+
+## Youtube
+
+[Presale & Whitelist in Candy Machine V2 with **SPL-TOKEN AIRDROP** (SOLANA NFT GUIDE)](https://www.youtube.com/watch?v=HPopPi-GTEI)
