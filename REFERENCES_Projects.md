@@ -6,6 +6,7 @@
 
 [**A Starter Kit for New Solana Developer**](https://hackmd.io/@ironaddicteddog/solana-starter-kit)
 
+[@lorisleiva/js-next-alpha v0.3.8 | Metaplex JavaScript SDK](https://npm.io/package/@lorisleiva/js-next-alpha)
 ## Youtube
 
 [**Create a Solana NFT collection** - Ultimate guide (devnet)](https://www.youtube.com/watch?v=35RO0lAEIxE&t=2876s)
