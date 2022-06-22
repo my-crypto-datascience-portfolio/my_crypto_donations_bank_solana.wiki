@@ -25,7 +25,11 @@
 
 **spl-token create-account** STM.json --**owner** ../token_owner/SUN.json --**fee-payer** ../token_owner/SUN.json -u testnet
 
-- Получили токен-аккаунт банка: 2HnsGRN.. [случайный адрес]
+- Получили токен-аккаунт банка: **2HnsGRN...** [случайный адрес] - **тут будем хранить запас токенов для наград** 
 
 
 `1.5 MINT токена на токен-аккаунт банка`
+
+**spl-token mint** STM.json 1000000 **2HnsGRN...** --**mint-authority** ../token_owner/SUN.json --**fee-payer** ../token_owner/SUN.json -u testnet
+
+- Создали для банка донатов **1 млн. токенов** (для будущих наград)
