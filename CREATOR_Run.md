@@ -19,7 +19,13 @@
 **spl-token create-token** STM.json --**mint-authority** ../token_owner/SUN.json --**fee-payer** ../token_owner/SUN.json -u testnet
 
 - Банк оплачивает создание токена и владеет правом MINT
+- **create-token** --decimals N - добавить параметр для указания decimals, отличного от 9 
 
 `1.4 Создание токен-аккаунта для банка`
+
+**spl-token create-account** STM.json --**owner** ../token_owner/SUN.json --**fee-payer** ../token_owner/SUN.json -u testnet
+
+- Получили токен-аккаунт банка: 2HnsGRN.. [случайный адрес]
+
 
 `1.5 MINT токена на токен-аккаунт банка`
