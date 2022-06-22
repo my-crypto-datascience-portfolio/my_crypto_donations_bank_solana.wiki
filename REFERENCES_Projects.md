@@ -12,3 +12,5 @@
 [**Create a Solana NFT collection** - Ultimate guide (devnet)](https://www.youtube.com/watch?v=35RO0lAEIxE&t=2876s)
 
 [**Create a Solana NFT collection** ultimate guide V2 Update](https://www.youtube.com/watch?v=S7ZgRxeqRDY)
+
+[Whitelist and Public Mint - **Create Solana NFT Collection using Metaplex Candy Machine V2**](https://www.youtube.com/watch?v=asnupAj-IJg)
