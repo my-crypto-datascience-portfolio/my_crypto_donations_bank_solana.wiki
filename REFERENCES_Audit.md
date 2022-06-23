@@ -4,3 +4,9 @@
 
 ---
 [**The Reality Behind Solana's Claimed 50K TPS Throughput**](https://docsend.com/view/vs2bhqiaqhbrxai9)
+
+---
+## Youtube
+
+[How to keep your Seed Phrase secure - Feb 8th '21](https://www.youtube.com/watch?v=p6lVh4x3q0o)
+
