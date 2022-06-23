@@ -16,3 +16,7 @@
 [Whitelist and Public Mint - **Create Solana NFT Collection using Metaplex Candy Machine V2**](https://www.youtube.com/watch?v=asnupAj-IJg)
 
 [How to Airdrop on Solana using Gumdrop - Nov 27th '21](https://www.youtube.com/watch?v=xCaBqvQZDLQ)
+
+**Storage**:
+
+[**Shadow Drive** is a Game Changer! [Solana Tutorial] - May 18th '22](https://www.youtube.com/watch?v=bRL4F8QNPiQ)
