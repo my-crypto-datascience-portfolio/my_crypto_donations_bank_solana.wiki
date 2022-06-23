@@ -26,3 +26,11 @@
 **[Having fun grouping arrays into maps with TypeScript](https://keestalkstech.com/2021/10/having-fun-grouping-arrays-into-maps-with-typescript/)**
 
 Т.е. из сохраненных слотов донатов (**мета-данных платежей**) можно построить всю статистику банка.
+
+### Рабочий вариант сортировки
+
+[**Sort an Array of Objects by Date in TypeScript**](https://bobbyhadz.com/blog/typescript-sort-array-of-objects-by-date)
+
+Массив структур (после **GROUP BY**) превращаем в MAP и сортируем (по суммам донатов USER'ов) - для вычисления **TOP-10 донатеров**.
+
+---
