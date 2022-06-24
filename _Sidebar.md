@@ -10,6 +10,8 @@
 - [**Разметка WEB страницы (UI)**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/DEPLOY_Web_Markup/)
 - [**Команды для запуска**](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Deploy_Run/)
 - [Создание банка донатов](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Deploy_Solana_Program/)
+- [Механизмы UPDATE](https://github.com/my-crypto-datascience-portfolio/my_crypto_donations_bank_solana/wiki/CREATOR_Update_Donation_Bank_Solana_Program/)
+
 ***
 
 ### **`Экран владельца (CREATOR)`**
