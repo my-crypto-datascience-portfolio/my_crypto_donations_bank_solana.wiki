@@ -17,6 +17,8 @@
 
 [How to Airdrop on Solana using Gumdrop - Nov 27th '21](https://www.youtube.com/watch?v=xCaBqvQZDLQ)
 
+[**Reveal NFT metadata on a smart contract**](https://www.youtube.com/watch?v=lL0NR4kJKcg)
+
 **Storage**:
 
 [**Shadow Drive** is a Game Changer! [Solana Tutorial] - May 18th '22](https://www.youtube.com/watch?v=bRL4F8QNPiQ)
