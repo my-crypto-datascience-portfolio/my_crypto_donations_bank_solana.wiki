@@ -10,6 +10,8 @@
 
 [**How NFTs are represented in Solana**](https://lorisleiva.com/owning-digital-assets-in-solana/how-nfts-are-represented-in-solana)
 
+[**Solana Web3 Tutorial (4)** — Interact with Token Program](https://blog.blockmagnates.com/solana-web3-tutorial-4-interact-with-token-program-78bb835f4399)
+
 ## Youtube
 
 [Presale & Whitelist in Candy Machine V2 with **SPL-TOKEN AIRDROP** (SOLANA NFT GUIDE)](https://www.youtube.com/watch?v=HPopPi-GTEI)
