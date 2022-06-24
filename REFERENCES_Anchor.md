@@ -13,3 +13,9 @@
 [Writing a Solana Program with Anchor [Solana Tutorial] - Feb 4th '22](https://www.youtube.com/watch?v=pCM3jY2aVmQ&t=43s)
 
 [Solana Bootcamp Chicago - Day 2 - Lecture: **Program derived addresses and cross program invocation**](https://www.youtube.com/watch?v=iMWaQRyjpl4&t=1921s)
+
+SOLANDY:
+
+[**How to code a Solana Program** [Solana Tutorial] - Jun 12th '22](https://www.youtube.com/watch?v=aQRWp2-qDew)
+
+[How to find valuable domains on Solana - May 10th '22](https://www.youtube.com/watch?v=1TH8hGESprs)
