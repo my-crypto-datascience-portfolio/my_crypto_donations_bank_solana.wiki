@@ -15,3 +15,5 @@
 [Solana NFT mint reveal - Launch Solana NFT collection with **Metaplex Candy Machine V2**](https://www.youtube.com/watch?v=K2ykv9IffdA)
 
 [Dynamic NFT mint price](https://www.youtube.com/watch?v=B1XNN3rSoe4)
+
+[**Build Own Solana Token and Token Dashboard** - Solana 101 Programming Tutorial](https://www.youtube.com/watch?v=IsTFNOedPkk)
