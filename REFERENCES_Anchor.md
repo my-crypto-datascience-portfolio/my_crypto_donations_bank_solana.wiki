@@ -12,6 +12,8 @@
 
 [**Anchor Example: Escrow Program**](https://rustrepo.com/repo/ironaddicteddog-anchor-escrow)
 
+[How to transfer custom token by '@solana/web3.js'](https://stackoverflow.com/questions/68236211/how-to-transfer-custom-token-by-solana-web3-js)
+
 ## Youtube
 
 [Create And Deploy First Solana Smart Contract](https://www.youtube.com/watch?v=A2mcVJYQcVs)
