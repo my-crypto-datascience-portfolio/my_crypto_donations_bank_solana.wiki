@@ -19,6 +19,8 @@
 
 [**Reveal NFT metadata on a smart contract**](https://www.youtube.com/watch?v=lL0NR4kJKcg)
 
+[How NFTs are represented on Solana](https://www.youtube.com/watch?v=76WnMFazOiU)
+
 **Storage**:
 
 [**Shadow Drive** is a Game Changer! [Solana Tutorial] - May 18th '22](https://www.youtube.com/watch?v=bRL4F8QNPiQ)
