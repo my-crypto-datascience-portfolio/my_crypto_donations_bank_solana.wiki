@@ -19,3 +19,6 @@ CHRT-токены также принимаются банком в качест
 
 До перевода токенов нам нужно прочитать баланс кошелька USER'а из Web-клиента
 
+**Получить адрес токен аккаунта без необходимости приватного ключа**:
+
+[**getAssociatedTokenAddress**](https://solana-labs.github.io/solana-program-library/token/js/modules.html#getAssociatedTokenAddress)
