@@ -22,6 +22,8 @@
 
 [Solana Bootcamp Chicago - Day 2 - Lecture: **Program derived addresses and cross program invocation**](https://www.youtube.com/watch?v=iMWaQRyjpl4&t=1921s)
 
+[Rust Solana Tutorial #8 - Mint NFTs with Rust, Anchor, & Metaplex!](https://www.youtube.com/watch?v=c1GJ-13z6pE)
+
 SOLANDY:
 
 [**How to code a Solana Program** [Solana Tutorial] - Jun 12th '22](https://www.youtube.com/watch?v=aQRWp2-qDew)
