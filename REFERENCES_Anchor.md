@@ -16,6 +16,8 @@
 
 ## Youtube
 
+[**Introduction to Anchor** | Solana development | CHAINLINK](https://www.youtube.com/watch?v=fPsH77ZoXt4)
+
 [Solana Tutorial for Beginners 🔥 | Anchor | Rust](https://www.youtube.com/watch?v=-T7YwlziAaM)
 
 [Create And Deploy First Solana Smart Contract](https://www.youtube.com/watch?v=A2mcVJYQcVs)
