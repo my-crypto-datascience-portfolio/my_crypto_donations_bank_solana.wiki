@@ -10,3 +10,5 @@
 
 [How to keep your Seed Phrase secure - Feb 8th '21](https://www.youtube.com/watch?v=p6lVh4x3q0o)
 
+[**How to Audit a Smart Contract** | Can you find the Solidity Security Vulnerabilities?](https://www.youtube.com/watch?v=TmZ8gH-toX0)
+
