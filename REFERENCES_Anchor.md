@@ -24,6 +24,8 @@
 
 [Rust Solana Tutorial #8 - Mint NFTs with Rust, Anchor, & Metaplex!](https://www.youtube.com/watch?v=c1GJ-13z6pE)
 
+[**Solana Smart Contract: Minting and Transfering Token**/NFT with Anchor](https://www.youtube.com/watch?v=3GHlk6vosQw)
+
 SOLANDY:
 
 [**How to code a Solana Program** [Solana Tutorial] - Jun 12th '22](https://www.youtube.com/watch?v=aQRWp2-qDew)
