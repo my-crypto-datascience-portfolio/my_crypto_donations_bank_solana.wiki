@@ -16,6 +16,8 @@
 
 ## Youtube
 
+[Creating a Simple Solana Smart Contract and Deploying to the Blockchain (Part 1)](https://www.youtube.com/watch?v=_0m8Op263kA)
+
 [**Introduction to Anchor** | Solana development | CHAINLINK](https://www.youtube.com/watch?v=fPsH77ZoXt4)
 
 [Solana Tutorial for Beginners 🔥 | Anchor | Rust](https://www.youtube.com/watch?v=-T7YwlziAaM)
