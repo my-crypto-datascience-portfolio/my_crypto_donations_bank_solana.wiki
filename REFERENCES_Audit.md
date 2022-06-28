@@ -15,3 +15,5 @@
 [How The Opyn Ethereum Contract was Hacked for $943,000 - Technical Review](https://www.youtube.com/watch?v=sMANc7K4lHk)
 
 [Advanced Smart Contract Security and Auditing Tools](https://www.youtube.com/watch?v=PTE1Hcqup_M)
+
+[**Smart Contract Security and Auditing 101** | CHAINLINK](https://www.youtube.com/watch?v=0aJfCug1zTM)
