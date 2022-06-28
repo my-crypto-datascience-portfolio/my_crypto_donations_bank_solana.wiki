@@ -18,6 +18,8 @@
 
 ## Youtube
 
+[Breakpoint 2021: **Why You Should Build Your DeFi Dapp Using Anchor**](https://www.youtube.com/watch?v=725ddOvfWjk)
+
 [Creating a Simple Solana Smart Contract and Deploying to the Blockchain (Part 1)](https://www.youtube.com/watch?v=_0m8Op263kA)
 
 [**Introduction to Anchor** | Solana development | CHAINLINK](https://www.youtube.com/watch?v=fPsH77ZoXt4)
