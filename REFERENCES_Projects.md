@@ -28,3 +28,7 @@
 **Solana Pay**:
 
 [Create Token / NFT with Metadata and Distribute/ Mint with **Solana Pay**](https://www.youtube.com/watch?v=wsO8SsBdLIQ)
+
+**DAO**:
+
+[**How To Build a DAO**: Code Along](https://www.youtube.com/watch?v=i5-3Wx_BrSA)
