@@ -1,5 +1,7 @@
 [@**solana/spl-token**](https://solana-labs.github.io/solana-program-library/token/js/modules.html)
 
+[**SPL-TOKEN** instruction.rs | source code](https://github.com/solana-labs/solana-program-library/blob/master/token/program/src/instruction.rs)
+
 [**Distribute Solana tokens**](https://github.com/solana-labs/solana/tree/master/tokens#distribute-spl-tokens)
 
 [Solana programs Part 1: **understanding SPL Token Mint**](https://medium.com/coinmonks/solana-programs-part-1-understanding-spl-token-mint-fabd13323219)
