@@ -14,6 +14,8 @@
 
 [How to transfer custom token by '@solana/web3.js'](https://stackoverflow.com/questions/68236211/how-to-transfer-custom-token-by-solana-web3-js)
 
+[**Using PDAs and SPL Token in Anchor**](https://betterprogramming.pub/using-pdas-and-spl-token-in-anchor-and-solana-df05c57ccd04)
+
 ## Youtube
 
 [Creating a Simple Solana Smart Contract and Deploying to the Blockchain (Part 1)](https://www.youtube.com/watch?v=_0m8Op263kA)
