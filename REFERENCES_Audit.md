@@ -12,3 +12,4 @@
 
 [**How to Audit a Smart Contract** | Can you find the Solidity Security Vulnerabilities?](https://www.youtube.com/watch?v=TmZ8gH-toX0)
 
+[How The Opyn Ethereum Contract was Hacked for $943,000 - Technical Review](https://www.youtube.com/watch?v=sMANc7K4lHk)
