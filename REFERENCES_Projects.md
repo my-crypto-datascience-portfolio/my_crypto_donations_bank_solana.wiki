@@ -24,3 +24,7 @@
 **Storage**:
 
 [**Shadow Drive** is a Game Changer! [Solana Tutorial] - May 18th '22](https://www.youtube.com/watch?v=bRL4F8QNPiQ)
+
+**Solana Pay**:
+
+[Create Token / NFT with Metadata and Distribute/ Mint with **Solana Pay**](https://www.youtube.com/watch?v=wsO8SsBdLIQ)
