@@ -19,3 +19,5 @@
 [**Smart Contract Security and Auditing 101** | CHAINLINK](https://www.youtube.com/watch?v=0aJfCug1zTM)
 
 [**How to become a smart contract auditor**?](https://www.youtube.com/watch?v=IrdEsqHxdCk)
+
+[Security By Design & Smart Contract Audits | Shayan Eskandari](https://www.youtube.com/watch?v=gfD1KBtLWZI)
