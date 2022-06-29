@@ -18,6 +18,8 @@
 
 ## Youtube
 
+[Solana Smart Contract Tutorial: **Using the Anchor Framework**](https://www.youtube.com/watch?v=CmG5_sIas1Q&t=2s)
+
 [Breakpoint 2021: **Why You Should Build Your DeFi Dapp Using Anchor**](https://www.youtube.com/watch?v=725ddOvfWjk)
 
 [Creating a Simple Solana Smart Contract and Deploying to the Blockchain (Part 1)](https://www.youtube.com/watch?v=_0m8Op263kA)
