@@ -21,3 +21,5 @@
 [**How to become a smart contract auditor**?](https://www.youtube.com/watch?v=IrdEsqHxdCk)
 
 [Security By Design & Smart Contract Audits | Shayan Eskandari](https://www.youtube.com/watch?v=gfD1KBtLWZI)
+
+[**Deep Dive Into Uniswap** V2 Contracts](https://www.youtube.com/watch?v=I6PuwIz-pqY)
