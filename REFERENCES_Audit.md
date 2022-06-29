@@ -17,3 +17,5 @@
 [Advanced Smart Contract Security and Auditing Tools](https://www.youtube.com/watch?v=PTE1Hcqup_M)
 
 [**Smart Contract Security and Auditing 101** | CHAINLINK](https://www.youtube.com/watch?v=0aJfCug1zTM)
+
+[**How to become a smart contract auditor**?](https://www.youtube.com/watch?v=IrdEsqHxdCk)
