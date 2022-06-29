@@ -23,6 +23,8 @@
 
 [Rust Solana Tutorial #9 - **Sell NFT**](https://www.youtube.com/watch?v=3tduM223KeE)
 
+[**Code a Subscription Payment** for Crypto with Solidity](https://www.youtube.com/watch?v=yMwdovqrbM4)
+
 **Storage**:
 
 [**Shadow Drive** is a Game Changer! [Solana Tutorial] - May 18th '22](https://www.youtube.com/watch?v=bRL4F8QNPiQ)
