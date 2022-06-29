@@ -27,3 +27,7 @@
 [Как сделать аирдроп на Солане с помощью Gumdrop — 27 ноября 21 г.](https://www.youtube.com/watch?v=xCaBqvQZDLQ&t=1162s)
 
 [**How to make money form Scammers** on Solana - Feb 2nd '22](https://www.youtube.com/watch?v=oYnFza7dLsc&t=916s)
+
+PDA:
+
+[**Rust Solana Tutorial** #10 - Program Derived Addresses (PDAs)](https://www.youtube.com/watch?v=JqINC16QrFM)
