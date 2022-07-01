@@ -14,6 +14,8 @@
 
 [How to transfer custom token by '@solana/web3.js'](https://stackoverflow.com/questions/68236211/how-to-transfer-custom-token-by-solana-web3-js)
 
+**CPI:**
+
 [**Using PDAs and SPL Token in Anchor**](https://betterprogramming.pub/using-pdas-and-spl-token-in-anchor-and-solana-df05c57ccd04)
 
 ## Youtube
