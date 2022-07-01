@@ -23,3 +23,5 @@
 [Security By Design & Smart Contract Audits | Shayan Eskandari](https://www.youtube.com/watch?v=gfD1KBtLWZI)
 
 [**Deep Dive Into Uniswap** V2 Contracts](https://www.youtube.com/watch?v=I6PuwIz-pqY)
+
+[**Learn Smart Contract Hacking**: Ultimate Guide](https://www.youtube.com/watch?v=TichhHxQ0zs)
