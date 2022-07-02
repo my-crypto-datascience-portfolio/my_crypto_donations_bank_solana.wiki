@@ -38,3 +38,7 @@
 [**How To Build a DAO**: Code Along](https://www.youtube.com/watch?v=i5-3Wx_BrSA)
 
 [Introduction to DAOs](https://www.youtube.com/watch?v=1ZFe_7ehlWw)
+
+**NFT Marketplace**:
+
+[**NFT Marketplace Landing page**, Profile Page, and Assets Page using NextJs | Crypto.com NFT Part 1](https://www.youtube.com/watch?v=pbqpKrz2XLU)
