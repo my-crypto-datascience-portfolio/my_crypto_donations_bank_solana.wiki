@@ -25,3 +25,5 @@
 [**Deep Dive Into Uniswap** V2 Contracts](https://www.youtube.com/watch?v=I6PuwIz-pqY)
 
 [**Learn Smart Contract Hacking**: Ultimate Guide](https://www.youtube.com/watch?v=TichhHxQ0zs)
+
+[**Разбираю скам-контракты Solidity**, в которые попали подписчики](https://www.youtube.com/watch?v=XrCKED474uI)
