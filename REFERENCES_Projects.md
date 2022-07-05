@@ -39,6 +39,8 @@
 
 [Introduction to DAOs](https://www.youtube.com/watch?v=1ZFe_7ehlWw)
 
+[**Build Your Own DAO** - Web3 Programming with Solidity, Hardhat, Moralis, React, Full-Stack Dapp](https://www.youtube.com/watch?v=sAcEJcwPTOk)
+
 **NFT Marketplace**:
 
 [**NFT Marketplace Landing page**, Profile Page, and Assets Page using NextJs | Crypto.com NFT Part 1](https://www.youtube.com/watch?v=pbqpKrz2XLU)
