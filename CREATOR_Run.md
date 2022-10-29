@@ -11,7 +11,7 @@
 
 `1.2 Генерация keypair для аккаунта банка (основное хранилище токена будет)`
 
-**solana-keygen grind** --starts-with SUM:1
+**solana-keygen grind** --starts-with SUN:1
 
 Получили файл: [**SUN**.. .json] 
 - keypair **для банка**
